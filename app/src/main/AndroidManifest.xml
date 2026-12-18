@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LayoutLab">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LinearLayoutActivity"
+            android:label="@string/title_linear"
+            android:exported="true" />
+        <activity
+            android:name=".TableLayoutActivity"
+            android:label="@string/title_table"
+            android:exported="true" />
+        <activity
+            android:name=".ConstraintLayout1Activity"
+            android:label="@string/title_constraint1"
+            android:exported="true" />
+        <activity
+            android:name=".ConstraintLayout2Activity"
+            android:label="@string/title_constraint2"
+            android:exported="true" />
+        <activity
+            android:name=".ComposeActivity"
+            android:label="@string/title_compose"
+            android:exported="true" />
+    </application>
+
+</manifest>

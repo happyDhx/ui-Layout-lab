@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android布局实验</string>
+    <string name="title_linear">线性布局</string>
+    <string name="title_table">表格布局</string>
+    <string name="title_constraint1">约束布局1</string>
+    <string name="title_constraint2">约束布局2</string>
+    <string name="title_compose">Compose 布局</string>
+</resources>

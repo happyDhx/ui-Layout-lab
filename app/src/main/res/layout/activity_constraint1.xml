@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 实验2-3：使用 ConstraintLayout 实现计算器界面（横向 + 纵向链） -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#009688"
+        android:paddingStart="16dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="14dp"
+        android:text="ConstraintLayoutTest"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvInput"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="18dp"
+        android:text="Input"
+        android:textColor="#757575"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle" />
+
+    <TextView
+        android:id="@+id/tvDisplay"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/bg_display"
+        android:gravity="end|center_vertical"
+        android:paddingEnd="12dp"
+        android:text="0.0"
+        android:textColor="#424242"
+        android:textSize="22sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvInput" />
+
+    <TextView
+        android:id="@+id/btn11"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="7"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintEnd_toStartOf="@id/btn12"
+        app:layout_constraintTop_toBottomOf="@id/tvDisplay"
+        app:layout_constraintBottom_toTopOf="@id/btn21"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn12"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="8"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn11"
+        app:layout_constraintEnd_toStartOf="@id/btn13"
+        app:layout_constraintTop_toBottomOf="@id/tvDisplay"
+        app:layout_constraintBottom_toTopOf="@id/btn22"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn13"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="9"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn12"
+        app:layout_constraintEnd_toStartOf="@id/btn14"
+        app:layout_constraintTop_toBottomOf="@id/tvDisplay"
+        app:layout_constraintBottom_toTopOf="@id/btn23"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn14"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="÷"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn13"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvDisplay"
+        app:layout_constraintBottom_toTopOf="@id/btn24"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn21"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="4"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintEnd_toStartOf="@id/btn22"
+        app:layout_constraintTop_toBottomOf="@id/btn11"
+        app:layout_constraintBottom_toTopOf="@id/btn31"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn22"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="5"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn21"
+        app:layout_constraintEnd_toStartOf="@id/btn23"
+        app:layout_constraintTop_toBottomOf="@id/btn12"
+        app:layout_constraintBottom_toTopOf="@id/btn32"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn23"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="6"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn22"
+        app:layout_constraintEnd_toStartOf="@id/btn24"
+        app:layout_constraintTop_toBottomOf="@id/btn13"
+        app:layout_constraintBottom_toTopOf="@id/btn33"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn24"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="×"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn23"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn14"
+        app:layout_constraintBottom_toTopOf="@id/btn34"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn31"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="1"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintEnd_toStartOf="@id/btn32"
+        app:layout_constraintTop_toBottomOf="@id/btn21"
+        app:layout_constraintBottom_toTopOf="@id/btn41"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn32"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="2"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn31"
+        app:layout_constraintEnd_toStartOf="@id/btn33"
+        app:layout_constraintTop_toBottomOf="@id/btn22"
+        app:layout_constraintBottom_toTopOf="@id/btn42"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn33"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="3"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn32"
+        app:layout_constraintEnd_toStartOf="@id/btn34"
+        app:layout_constraintTop_toBottomOf="@id/btn23"
+        app:layout_constraintBottom_toTopOf="@id/btn43"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn34"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="-"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn33"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn24"
+        app:layout_constraintBottom_toTopOf="@id/btn44"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn41"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="."
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintEnd_toStartOf="@id/btn42"
+        app:layout_constraintTop_toBottomOf="@id/btn31"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn42"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="0"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn41"
+        app:layout_constraintEnd_toStartOf="@id/btn43"
+        app:layout_constraintTop_toBottomOf="@id/btn32"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn43"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="="
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn42"
+        app:layout_constraintEnd_toStartOf="@id/btn44"
+        app:layout_constraintTop_toBottomOf="@id/btn33"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+    <TextView
+        android:id="@+id/btn44"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="6dp"
+        android:background="@drawable/bg_key"
+        android:gravity="center"
+        android:text="+"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        app:layout_constraintStart_toEndOf="@id/btn43"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn34"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_chainStyle="spread_inside" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
